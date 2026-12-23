@@ -10,8 +10,6 @@ source:
     - {{ cran_mirror }}/src/contrib/rmarkdown_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/rmarkdown/rmarkdown_{{ version }}.tar.gz
   sha256: 363bfae71d928474aba83b62379f8181f0680324234e51a6d7f27e7bff68955b
-  patches:
-    - patches/0001-fix-test-yaml-for-new-pandoc.patch
 
 build:
   number: 0
