@@ -1,4 +1,4 @@
-{% set version = "2.32" %}
+{% set version = "2.33" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,12 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/rmarkdown_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/rmarkdown/rmarkdown_{{ version }}.tar.gz
-  sha256: f7fab8ae670d18a4b91409d11e4275b565c4081d77c4522443d01f94a8c2acee
-  patches:
-    - patches/0001-fix-test-yaml-for-new-pandoc.patch
+  sha256: 363bfae71d928474aba83b62379f8181f0680324234e51a6d7f27e7bff68955b
 
 build:
-  number: 1
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
